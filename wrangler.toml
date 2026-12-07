@@ -3,7 +3,9 @@ main = "worker.js"
 compatibility_date = "2026-04-01"
 workers_dev = true
 
+[[kv_namespaces]]
+binding = "KV"
+id = "cfcc1efb1d0842f7b11dc515242f94fd"
+
 [vars]
 HISTORY_URL = "https://tx-sunhot.adamzeus28.workers.dev/history?limit=100"
-TX_OWNER = "@cskhzeuss9"
-TX_GAME = "SUNHOT"
